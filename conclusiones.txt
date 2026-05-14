@@ -1,0 +1,8 @@
+Se adjuntan evidencias de la ejecucion realizada, junto con un reporte jtl en la carpeta de logs
+
+- Se ejecuto una prueba de carga de 15 minutos, con 7.5 minutos de rampa
+- La prueba alcanzó más de 20 TPS
+- El tiempo P90 de respuesta fue inferior a 1.5 segundos, se controló este requisito con un duration assertion
+- La tasa de error fue menor al 3%
+- Se utilizó parametrización mediante CSV
+- Se utilizó Arrivals Thread Group para controlar el throughput de la prueba
